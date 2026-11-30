@@ -22,8 +22,8 @@ public class V6 {
             }
 
 
-            for (int j = i - 1; j >= ini; j--) {
-                v[j + 1] = v[j];
+            for (int j = i; j > ini; j--) {
+                v[j] = v[j - 1];
             }
             v[ini] = x;
         }
@@ -87,11 +87,11 @@ public class V6 {
                 cont += 1;
             }
 
-            cont += 2;
             cont += 1;
-            for (int j = i - 1; j >= ini; j--) {
+            cont += 1;
+            for (int j = i; j > ini; j--) {
                 cont += 4;
-                v[j + 1] = v[j];
+                v[j] = v[j - 1];
                 cont += 1;
                 cont += 1;
             }
