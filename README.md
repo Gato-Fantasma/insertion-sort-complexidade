@@ -45,3 +45,21 @@ Experimento: tempo (mediana de 5 repetições) e primitivas para 8 tamanhos de n
 java -cp out Experimento > resultados.csv
 
 A saída é em CSV (versao,n,tempo_ms,primitivas) e pode ser aberta numa planilha para gerar os gráficos. As linhas que começam com # são informações (máquina, caso medido, ganho total).
+
+Resultados
+
+Correção: as 7 versões (e os métodos com contador) passaram nos 1.013 testes de equivalência.
+
+Primitivas e tempo (pior caso do PDF, vetor decrescente):
+
+Versão	Primitivas (n = 1.000)	Tempo em ms (n = 20.000, mediana)
+V0	8.000.993	101,54
+V1	6.503.492	103,30
+V2	5.006.990	52,68
+V3	4.508.489	55,85
+V4	3.499.517	59,47
+V5	3.499.506	59,09
+V6	3.073.740	12,92
+Da V0 para a V6, as primitivas caíram 61,6% e o tempo ficou 7,86x menor.
+Todas as versões continuam Θ(n²): as refatorações reduziram a constante, não a classe.
+O tempo nem sempre acompanha as primitivas (por exemplo, V0 → V1 quase não mudou e V5 → V6 caiu 4,6x). O relatório discute essas diferenças entre teoria e medição.
