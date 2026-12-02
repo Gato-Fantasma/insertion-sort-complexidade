@@ -1,4 +1,4 @@
-Insertion Sort: análise de complexidade e refatoração
+# **Insertion Sort: análise de complexidade e refatoração**
 
 Projeto prático da disciplina Complexidade de Algoritmos (Prof. Dr. Leonardo Angelo, UNIPÊ, 2026.2), Tema 3: Insertion Sort.
 
